@@ -7,5 +7,5 @@ AAAI 2027
 
 ## Paper
 
-[Extended Version (PDF)](paper/P2EC_Extended%20version.pdf)
+[Extended Version (PDF)](https://github.com/lbh0907/P2EC/blob/main/paper/P2EC_Extended%20version.pdf)
 
